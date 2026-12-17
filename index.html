@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ლუარსაბ თათქარიძე — პირადი გვერდი</title>
+  <meta name="description" content="თავად ლუარსაბ თათქარიძის პირადი გვერდი: ბიოგრაფია, დღის განრიგი, ღირსებები და „ღირსებები“. ილია ჭავჭავაძის „კაცია-ადამიანი?!“-ს მიხედვით.">
+  <meta property="og:title" content="ლუარსაბ თათქარიძე — პირადი გვერდი">
+  <meta property="og:description" content="თავადი, კახელი, ულვაშის მფლობელი.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600&family=Noto+Sans+Georgian:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #FBF6EC;
+      --paper-dark: #F1E7D3;
+      --ink: #3B2F2A;
+      --wine: #8C2F39;
+      --gold: #B8893B;
+      --muted: #85776C;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans Georgian", sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    h1, h2, h3 { font-family: "Noto Serif Georgian", serif; font-weight: 600; line-height: 1.3; }
+
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    /* ===== ზედა ნაწილი ===== */
+    header {
+      border-bottom: 1px solid var(--paper-dark);
+      padding: 18px 0;
+    }
+
+    header .wrap { display: flex; justify-content: space-between; align-items: center; }
+
+    .sign { display: flex; align-items: center; gap: 10px; font-family: "Noto Serif Georgian", serif; }
+    .sign svg { width: 42px; }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover { color: var(--wine); }
+
+    /* ===== პორტრეტი ===== */
+    .intro {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 70px 0 60px;
+    }
+
+    .frame {
+      padding: 10px;
+      background: #fff;
+      border: 1px solid var(--paper-dark);
+      transform: rotate(-2deg);
+      box-shadow: 6px 8px 0 var(--paper-dark);
+    }
+
+    .frame img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      display: block;
+      background: var(--paper-dark);
+    }
+    .frame svg {
+  width: 100%;
+  display: block;
+}
+
+    .frame figcaption {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-top: 8px;
+    }
+
+    .intro small { color: var(--gold); letter-spacing: 0.12em; }
+    .intro h1 { font-size: 2.6rem; margin: 6px 0 14px; }
+    .intro p { margin: 0; }
+
+    /* ===== სექციები ===== */
+    section { padding: 50px 0; border-top: 1px dashed var(--paper-dark); }
+    section h2 { font-size: 1.6rem; margin: 0 0 24px; }
+    section h2 span { color: var(--wine); }
+
+    /* ჩემ შესახებ */
+    dl { display: grid; grid-template-columns: 180px 1fr; gap: 12px 24px; margin: 0; }
+    dt { font-weight: 400; color: var(--muted); }
+    dd { margin: 0; }
+
+    /* დღის განრიგი */
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--paper-dark); vertical-align: top; }
+    th { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+    td:first-child { width: 110px; font-family: "Noto Serif Georgian", serif; color: var(--wine); }
+
+    /* ღირსებები */
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+
+    .col { background: #fff; padding: 26px 28px; border: 1px solid var(--paper-dark); }
+    .col h3 { margin: 0 0 10px; font-size: 1.15rem; }
+    .col ul { margin: 0; padding-left: 20px; }
+    .col li { margin-bottom: 10px; }
+    .col.bad { background: var(--paper-dark); }
+    .col.bad h3 { color: var(--wine); }
+
+    .icons { display: flex; gap: 36px; justify-content: center; margin-top: 36px; }
+    .icons figure { margin: 0; text-align: center; font-size: 0.85rem; color: var(--muted); }
+    .icons svg { width: 70px; height: 70px; display: block; margin: 0 auto 6px; }
+
+    /* ციტატა */
+    blockquote {
+      margin: 0;
+      padding: 10px 0 10px 24px;
+      border-left: 3px solid var(--gold);
+      font-family: "Noto Serif Georgian", serif;
+      font-size: 1.15rem;
+    }
+
+    blockquote footer { font-family: "Noto Sans Georgian", sans-serif; font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+    /* სტუმრების წიგნი */
+    form { display: grid; gap: 14px; max-width: 460px; }
+    label { font-size: 0.9rem; color: var(--muted); }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--paper-dark);
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+
+    button {
+      justify-self: start;
+      padding: 10px 26px;
+      background: var(--wine);
+      color: #fff;
+      border: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    button:hover { background: var(--ink); }
+
+    #answer { color: var(--wine); font-family: "Noto Serif Georgian", serif; }
+
+    /* ქვედა ნაწილი */
+    .page-footer {
+      text-align: center;
+      padding: 36px 0 44px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--paper-dark);
+    }
+
+    @media (max-width: 680px) {
+      .intro, .two, dl { grid-template-columns: 1fr; }
+      .frame { max-width: 220px; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div class="sign">
+        <!-- ულვაში — გვარის გერბი -->
+        <svg viewBox="0 0 100 40" aria-hidden="true">
+          <path d="M50 18 C40 8, 22 6, 12 16 C6 22, 2 20, 2 14 C2 26, 16 32, 30 28 C40 25, 46 22, 50 20 C54 22, 60 25, 70 28 C84 32, 98 26, 98 14 C98 20, 94 22, 88 16 C78 6, 60 8, 50 18 Z" fill="#3B2F2A"/>
+        </svg>
+        ლ. თათქარიძე
+      </div>
+      <nav>
+        <a href="#about">ჩემ შესახებ</a>
+        <a href="#day">ჩემი დღე</a>
+        <a href="#virtues">ღირსებები</a>
+        <a href="#guests">სტუმრებს</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="intro" style="border-top:none">
+      <figure class="frame">
+        <svg viewBox="0 0 300 400" role="img" aria-label="ლუარსაბ თათქარიძის ნახატი">
+  <rect width="300" height="400" fill="#F1E7D3"/>
+  <!-- ბალიში -->
+  <rect x="30" y="250" width="240" height="70" rx="30" fill="#E6D6BA"/>
+  <!-- ჩოხა -->
+  <path d="M60 400 C55 300, 85 250, 150 245 C215 250, 245 300, 240 400 Z" fill="#8C2F39"/>
+  <!-- მუცელი -->
+  <ellipse cx="150" cy="345" rx="62" ry="55" fill="#7A2731"/>
+  <!-- ახალუხი -->
+  <path d="M132 250 L150 330 L168 250 Z" fill="#FBF6EC"/>
+  <!-- მასრები -->
+  <g stroke="#B8893B" stroke-width="5" stroke-linecap="round">
+    <line x1="92" y1="285" x2="118" y2="285"/><line x1="90" y1="298" x2="118" y2="298"/><line x1="90" y1="311" x2="118" y2="311"/>
+    <line x1="182" y1="285" x2="208" y2="285"/><line x1="182" y1="298" x2="210" y2="298"/><line x1="182" y1="311" x2="210" y2="311"/>
+  </g>
+  <!-- ქამარი -->
+  <rect x="88" y="352" width="124" height="10" rx="4" fill="#3B2F2A"/>
+  <rect x="142" y="349" width="16" height="16" rx="3" fill="#B8893B"/>
+  <!-- კისერი და თავი -->
+  <rect x="134" y="215" width="32" height="38" fill="#E9C3A6"/>
+  <ellipse cx="150" cy="170" rx="58" ry="64" fill="#F0CDB0"/>
+  <ellipse cx="92" cy="175" rx="9" ry="14" fill="#E9C3A6"/>
+  <ellipse cx="208" cy="175" rx="9" ry="14" fill="#E9C3A6"/>
+  <!-- ფაფახი -->
+  <path d="M94 128 C94 70, 206 70, 206 128 Z" fill="#3B2F2A"/>
+  <rect x="90" y="118" width="120" height="16" rx="8" fill="#2C2320"/>
+  <!-- წარბები -->
+  <path d="M112 150 q14 -8 28 0" stroke="#3B2F2A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M160 150 q14 -8 28 0" stroke="#3B2F2A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- მძინარე თვალები -->
+  <path d="M116 167 q10 7 20 0" stroke="#3B2F2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M164 167 q10 7 20 0" stroke="#3B2F2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- ლოყები -->
+  <circle cx="114" cy="192" r="11" fill="#E8A792" opacity="0.6"/>
+  <circle cx="186" cy="192" r="11" fill="#E8A792" opacity="0.6"/>
+  <!-- ცხვირი -->
+  <path d="M150 168 q-8 22 2 26" stroke="#C99A7E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- ულვაში -->
+  <path transform="translate(80 192) scale(1.4)" d="M50 18 C40 8, 22 6, 12 16 C6 22, 2 20, 2 14 C2 26, 16 32, 30 28 C40 25, 46 22, 50 20 C54 22, 60 25, 70 28 C84 32, 98 26, 98 14 C98 20, 94 22, 88 16 C78 6, 60 8, 50 18 Z" fill="#3B2F2A"/>
+  <!-- ტუჩი -->
+  <path d="M142 228 q8 5 16 0" stroke="#B86F62" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Zzz -->
+  <text x="222" y="92" font-family="Georgia, serif" font-size="22" fill="#B8893B">z</text>
+  <text x="238" y="72" font-family="Georgia, serif" font-size="28" fill="#B8893B">z</text>
+  <text x="256" y="48" font-family="Georgia, serif" font-size="34" fill="#B8893B">Z</text>
+</svg>
+        <figcaption>პორტრეტი სადილის შემდეგ</figcaption>
+      </figure>
+      <div>
+        <small>თავადი · კახელი · ულვაშის მფლობელი</small>
+        <h1>ლუარსაბ თათქარიძე</h1>
+        <p>მოგესალმებით ჩემს პირად გვერდზე. ეს გვერდი, რასაკვირველია, მე თვითონ არ გამიკეთებია — ამდენი შრომა თავადს არ შეჰფერის. თქვენ წინაშეა კაცი, რომელსაც ცხოვრებაში არაფერი უჩქარია, არც არავისთვის დაუშავებია რამე და, ღმერთმა იცის, არც არაფერი გაუკეთებია.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>ჩემ <span>შესახებ</span></h2>
+      <dl>
+        <dt>სახელი, გვარი</dt>
+        <dd>ლუარსაბ თათქარიძე. გვარი ძველია და პატივსაცემი — ამაზე მეტი რაღა უნდა ითქვას?</dd>
+
+        <dt>წარმოშობა</dt>
+        <dd>ილია ჭავჭავაძის მოთხრობა „კაცია-ადამიანი?!“. მწერალმა მთელი სიმართლე დაწერა ჩემზე — ჯობდა, არ დაეწერა.</dd>
+
+        <dt>საცხოვრებელი</dt>
+        <dd>კახეთი, ჩემი მამული. უფრო ზუსტად — ჩემი ტახტი.</dd>
+
+        <dt>ოჯახი</dt>
+        <dd>მეუღლე — დარეჯანი. ერთად ვჭამთ, ერთად გვძინავს და ერთად ვკამათობთ იმაზე, რაც არც ერთს არ გვესმის.</dd>
+
+        <dt>პროფესია</dt>
+        <dd>თავადობა. დასვენების დღეები არ მაქვს, რადგან სამუშაო დღეებიც არ მაქვს.</dd>
+
+        <dt>განათლება</dt>
+        <dd>წერა-კითხვა ვიცი, მაგრამ თავს არ ვიღლი. ბევრი კითხვა კაცს თავს უბრუებს.</dd>
+
+        <dt>გატაცებები</dt>
+        <dd>ჭამა, ძილი, ულვაშების გრეხა და ჭამაზე ფიქრი ძილის წინ.</dd>
+      </dl>
+    </section>
+
+    <section id="day">
+      <h2>ჩემი <span>დღის წესრიგი</span></h2>
+      <table>
+        <thead>
+          <tr><th>დრო</th><th>საქმე</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>დილით</td><td>გაღვიძება. თუ ღირს, რასაკვირველია.</td></tr>
+          <tr><td>შემდეგ</td><td>საუზმე — მსუბუქი, ოღონდ ბევრი.</td></tr>
+          <tr><td>შუადღე</td><td>სადილი. ყველაზე საპასუხისმგებლო საქმე მთელი დღისა.</td></tr>
+          <tr><td>ნაშუადღევს</td><td>ძილი სადილის მოსანელებლად.</td></tr>
+          <tr><td>საღამოს</td><td>ვახშამი და ულვაშების მოვლა სარკის წინ.</td></tr>
+          <tr><td>ღამით</td><td>ძილი. ხვალინდელი დღის მძიმე გეგმას ძალა სჭირდება.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="virtues">
+      <h2>ღირსებები და <span>„ღირსებები“</span></h2>
+      <div class="two">
+        <div class="col">
+          <h3>რითაც ვამაყობ</h3>
+          <ul>
+            <li>სტუმართმოყვარე ვარ: სუფრა ჩემთან არასოდეს ცარიელდება.</li>
+            <li>ერთგული ქმარი ვარ — დარეჯანს არასოდეს ვტოვებ, განსაკუთრებით ჭამის დროს.</li>
+            <li>მშვიდი კაცი ვარ: ჩხუბი დაღლილობაა, დაღლილობა კი — უბედურება.</li>
+            <li>გვარს ვაფასებ და ულვაშებს — უფრო მეტად.</li>
+          </ul>
+        </div>
+        <div class="col bad">
+          <h3>რასაც სხვები მიწუნებენ</h3>
+          <ul>
+            <li>„ზარმაცია“ — მე ამას დასვენების სიყვარულს ვეძახი.</li>
+            <li>„ღორმუცელაა“ — მადიანი ვარ, ეს ჯანმრთელობის ნიშანია.</li>
+            <li>„არაფერი აინტერესებს“ — რისთვის უნდა ვიდარდო იმაზე, რაც ჩემი ტახტიდან არ ჩანს?</li>
+            <li>„ახლის ეშინია“ — ძველს რა სჭირს? მამაჩემიც ასე ცხოვრობდა.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="icons">
+        <figure>
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <ellipse cx="40" cy="48" rx="32" ry="12" fill="none" stroke="#3B2F2A" stroke-width="2.5"/>
+            <ellipse cx="40" cy="46" rx="20" ry="6" fill="#F1E7D3"/>
+            <path d="M30 40 q10 -14 20 0" fill="none" stroke="#B8893B" stroke-width="2.5"/>
+          </svg>
+          სადილი
+        </figure>
+        <figure>
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <rect x="10" y="40" width="60" height="20" rx="8" fill="#F1E7D3" stroke="#3B2F2A" stroke-width="2.5"/>
+            <path d="M52 18 a12 12 0 1 0 12 16 a9 9 0 1 1 -12 -16z" fill="#B8893B"/>
+          </svg>
+          ძილი
+        </figure>
+        <figure>
+          <svg viewBox="0 0 100 40" aria-hidden="true">
+            <path d="M50 18 C40 8, 22 6, 12 16 C6 22, 2 20, 2 14 C2 26, 16 32, 30 28 C40 25, 46 22, 50 20 C54 22, 60 25, 70 28 C84 32, 98 26, 98 14 C98 20, 94 22, 88 16 C78 6, 60 8, 50 18 Z" fill="#8C2F39"/>
+          </svg>
+          ულვაში
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <blockquote>
+        კაცია-ადამიანი?!
+        <footer>— ილია ჭავჭავაძე. კითხვა, რომელზეც ჯერ პასუხი ვერ მოვიფიქრე. ვფიქრობ, ხვალ, სადილის მერე.</footer>
+      </blockquote>
+    </section>
+
+    <section id="guests">
+      <h2>სტუმრების <span>წიგნი</span></h2>
+      <p>მოგვწერეთ. დარეჯანი წაიკითხავს და, თუ რამე საინტერესო იქნება, გამაღვიძებს.</p>
+
+      <form id="guestForm">
+        <div>
+          <label for="name">თქვენი სახელი</label>
+          <input type="text" id="name" required>
+        </div>
+        <div>
+          <label for="verdict">თქვენი აზრით, ლუარსაბი —</label>
+          <select id="verdict">
+            <option>კაცია</option>
+            <option>ადამიანი</option>
+            <option>ორივე</option>
+            <option>ვერ გადავწყვიტე, მეც მეძინება</option>
+          </select>
+        </div>
+        <div>
+          <label for="note">შენიშვნა</label>
+          <textarea id="note" rows="3"></textarea>
+        </div>
+        <button type="submit">ჩაწერა</button>
+        <p id="answer"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    გვერდს ამუშავებს დარეჯანი, რადგან ლუარსაბს სძინავს.<br>
+    პერსონაჟი: ილია ჭავჭავაძე, „კაცია-ადამიანი?!“
+  </footer>
+
+  <script>
+    document.getElementById("guestForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      document.getElementById("answer").textContent =
+        "გმადლობთ, " + name + "! ლუარსაბი გაიღვიძებს და აუცილებლად წაიკითხავს. ალბათ.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
